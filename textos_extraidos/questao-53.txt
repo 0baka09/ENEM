@@ -1,0 +1,15 @@
+QUESTÃO 53
+Diferenças entre inundação gradual e brusca
+
+**[FIGURA: Um gráfico de linhas em um sistema de coordenadas cartesianas. O eixo vertical (y) é rotulado "Velocidade" e o eixo horizontal (x) é rotulado "Tempo de duração". Duas curvas são apresentadas:
+1.  Uma curva tracejada azul, identificada como "Inundação brusca", que mostra um pico de velocidade alto e estreito, indicando uma velocidade máxima atingida rapidamente e com um tempo de duração relativamente curto.
+2.  Uma curva de pontos vermelhos, identificada como "Inundação gradual", que mostra um pico de velocidade mais baixo e mais largo, indicando uma velocidade máxima atingida mais lentamente e com um tempo de duração significativamente maior.]**
+
+TOMINAGA, L. K.; SANTORO, J.; AMARAL, R. Desastres naturais: conhecer para prevenir. São Paulo: Instituto Geológico, 2009 (adaptado).
+
+A desproporção de velocidade e tempo de duração nos tipos de inundação destacados é condicionada pela
+A variabilidade solar anual.
+B temperatura média mensal.
+C declividade do relevo local.
+D dinâmica tectônica regional.
+E gradação da turbidez fluvial.
